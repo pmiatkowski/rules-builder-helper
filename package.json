@@ -1,0 +1,23 @@
+{
+  "name": "rule-set-builder",
+  "version": "1.0.0",
+  "description": "A CLI tool to build custom rule sets for coding agents.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx build-rules.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.2.20"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.7",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
